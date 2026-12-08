@@ -1,8 +1,8 @@
 """Generates the toolbox grid: one same-size tile per skill, in the style of skillicons.dev.
 
 Tiles come from skillicons.dev's artwork where it exists, otherwise from Simple Icons brand logos,
-otherwise from a small drawn glyph. The skill list mirrors mohameddddt.github.io (lib/skills.ts),
-groups in the site's order and skills by how many projects use them.
+otherwise from a small drawn glyph. The list is a short pick of the core skills; the full set lives on mohameddddt.github.io
+(lib/skills.ts).
 Needs network access to fetch the logos.
 
 Usage: python scripts/generate_toolbox.py [output_dir]   # defaults to ./assets
@@ -28,44 +28,9 @@ THEMES = {
 
 # (label, source): "si:Name" = skillicons file, "simple:slug" = Simple Icons, "g:name" = drawn glyph
 SKILLS = [
-    # Languages
-    ("Python", "si:Python"), ("Dart", "si:Dart"), ("TypeScript", "si:TypeScript"), ("JavaScript", "si:JavaScript"),
-    ("SQL", "g:sql"), ("Kotlin", "si:Kotlin"), ("Rust", "si:Rust"), ("Java", "si:Java"),
-    # Machine learning
-    ("scikit-learn", "si:ScikitLearn|SciKitLearn"), ("NumPy", "simple:numpy"), ("Jupyter", "simple:jupyter"), ("PyTorch", "si:PyTorch"),
-    ("pandas", "simple:pandas"), ("Matplotlib", "g:plot"), ("XGBoost", "g:tree"), ("Transformers", "simple:huggingface"),
-    ("Ensembles", "g:ensemble"), ("LightGBM", "g:leaftree"), ("WavLM", "g:wave"), ("MedCPT", "g:medical"),
-    ("MobileNetV3", "g:mobilenet"), ("TF Lite", "si:TensorFlow"), ("librosa", "g:spectrogram"), ("SciPy", "simple:scipy"),
-    # LLMs & retrieval
-    ("Gemini API", "simple:googlegemini"), ("RAG", "g:rag"), ("Embeddings", "g:embeddings"), ("pgvector", "g:pgvector"),
-    # Optimization
-    ("Integer prog.", "g:lattice"), ("PuLP", "g:lp"), ("Branch & Bound", "g:bnb"), ("Genetic algos", "g:dna"),
-    ("Sim. annealing", "g:anneal"), ("ALNS", "g:alns"), ("Dynamic prog.", "g:dp"),
-    # Backend & APIs
-    ("FastAPI", "si:FastAPI"), ("JWT", "simple:jsonwebtokens"), ("Flask", "si:Flask"), ("Node.js", "si:NodeJS"),
-    ("Express", "si:ExpressJS"), ("SQLAlchemy", "simple:sqlalchemy"), ("Gunicorn", "simple:gunicorn"), ("Celery", "simple:celery"),
-    # Web & desktop
-    ("React", "si:React"), ("Vite", "si:Vite"), ("Next.js", "si:NextJS"), ("Tailwind CSS", "si:TailwindCSS"),
-    ("TanStack Query", "simple:reactquery"), ("MapLibre", "simple:maplibre"), ("Electron", "si:Electron"),
-    ("WebView2", "g:window"), ("Win32 API", "g:chip"),
-    # Mobile
-    ("Flutter", "si:Flutter"), ("SQLite", "si:SQLite"), ("BLoC", "g:bloc"), ("Firebase FCM", "si:Firebase"),
-    ("Compose", "simple:jetpackcompose"), ("Material 3", "simple:materialdesign"), ("Coil", "g:image"),
-    ("DataStore", "g:keyvalue"), ("Provider", "g:provider"), ("GetIt", "g:locator"), ("Hive", "g:hive"),
-    # Data & cloud
-    ("PostgreSQL", "si:PostgreSQL"), ("Supabase", "si:Supabase"), ("Render", "simple:render"), ("Vercel", "si:Vercel"),
-    ("PostGIS", "g:map"), ("Redis", "si:Redis"), ("Kaggle", "simple:kaggle"),
-    # Media
-    ("FFmpeg", "simple:ffmpeg"), ("yt-dlp", "g:download"), ("ExoPlayer", "g:play"), ("WebTorrent", "g:magnet"),
-    ("Invidious", "simple:invidious"), ("Chromaprint", "g:fingerprint"), ("PDFium", "g:document"),
-    # Quality & DevOps
-    ("GitHub Actions", "si:GithubActions"), ("Docker", "si:Docker"), ("pytest", "simple:pytest"), ("Sentry", "si:Sentry"),
-    ("Playwright", "g:browsertest"),
-    # Domains
-    ("Computer vision", "si:OpenCV"), ("NLP", "g:chat"), ("Audio", "g:speaker"), ("Geospatial", "g:globe"),
-    ("Sports analytics", "g:ball"), ("Security", "g:shield"),
-    # Also from coursework and everyday use
-    ("C", "si:C"), ("C++", "si:CPP"), ("Bash", "si:Bash"), ("Linux", "si:Linux"), ("Git", "si:Git"),
+    ("Python", "si:Python"), ("PyTorch", "si:PyTorch"), ("scikit-learn", "si:ScikitLearn|SciKitLearn"),
+    ("Hugging Face", "simple:huggingface"), ("FastAPI", "si:FastAPI"), ("TypeScript", "si:TypeScript"),
+    ("React", "si:React"), ("Flutter", "si:Flutter"), ("PostgreSQL", "si:PostgreSQL"), ("Docker", "si:Docker"),
 ]
 
 # Simple Icons colours that vanish on a tile, per theme
@@ -357,7 +322,7 @@ def tile(source, mode, prefix):
 
 def grid(mode):
     t = THEMES[mode]
-    W, COLS, TILE = 880, 9, 72
+    W, COLS, TILE = 880, 10, 72
     cell = W / COLS
     ROW = TILE + 44
     out = ""

@@ -146,7 +146,7 @@ I'm in my fourth year at ENSIA, the National Higher School of Artificial Intelli
 <a href="https://mohameddddt.github.io/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
-    <img alt="Python, Dart, TypeScript, JavaScript, SQL, Kotlin, Rust, Java, scikit-learn, NumPy, Jupyter, PyTorch, pandas, Matplotlib, XGBoost, Hugging Face Transformers, ensembles, LightGBM, WavLM, MedCPT, MobileNetV3, TensorFlow Lite, librosa, SciPy, Gemini API, RAG, embeddings, pgvector, integer programming, PuLP, Branch and Bound, genetic algorithms, simulated annealing, ALNS, dynamic programming, FastAPI, JWT, Flask, Node.js, Express, SQLAlchemy, Gunicorn, Celery, React, Vite, Next.js, Tailwind CSS, TanStack Query, MapLibre, Electron, WebView2, Win32 API, Flutter, SQLite, BLoC, Firebase Cloud Messaging, Jetpack Compose, Material 3, Coil, DataStore, Provider, GetIt, Hive, PostgreSQL, Supabase, Render, Vercel, PostGIS, Redis, Kaggle, FFmpeg, yt-dlp, ExoPlayer, WebTorrent, Invidious, Chromaprint, PDFium, GitHub Actions, Docker, pytest, Sentry, Playwright, computer vision, NLP, audio, geospatial, sports analytics, security, C, C++, Bash, Linux, Git" src="assets/toolbox-light.svg" width="100%">
+    <img alt="Python, PyTorch, scikit-learn, Hugging Face, FastAPI, TypeScript, React, Flutter, PostgreSQL, Docker" src="assets/toolbox-light.svg" width="100%">
   </picture>
 </a>
 
